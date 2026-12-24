@@ -1,0 +1,14 @@
+# Your shop details. They are used on every page.
+title: Pratheepan design agency
+email: pratheepan30599@gmail.com
+behance: https://www.behance.net/pratheepannair
+url: https://pratheepan30599.github.io
+
+collections:
+  products:
+    output: true
+    permalink: /:name/
+defaults:
+  - scope: { path: "", type: products }
+    values: { layout: product }
+exclude: [README.md]

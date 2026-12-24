@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<div class="w hero">
+<div><h1>{{ page.title }}</h1>
+<p>{{ page.summary }}</p>
+<div class="btns"><a class="b" href="{{ page.buy }}">Buy for ${{ page.price }}</a>{% if page.demo %}<a class="b g" href="{{ page.demo }}">See the demo</a>{% endif %}</div></div>
+<img class="shot" src="{{ page.image }}" alt="{{ page.image_alt | escape }}">
+</div>
+<section class="get{% unless page.detail_image %} solo{% endunless %}"><div class="w">
+{% if page.detail_image %}<img src="{{ page.detail_image }}" loading="lazy" alt="{{ page.detail_alt | escape }}">{% endif %}
+<div><h2>What you get</h2><dl>
+{% for f in page.features %}<div><dt>{{ f.title }}</dt><dd>{{ f.text }}</dd></div>
+{% endfor %}</dl></div></div></section>
+<section class="w buy"><h2>Price and delivery</h2>
+<div class="price"><b>${{ page.price }}</b><p>One payment, no subscription. Tax may be added at checkout, depending on your country.</p></div>
+<ol class="steps"><li><h3>Pay by card</h3><p>Checkout is handled by Dodo Payments.</p></li><li><h3>Get your link</h3><p>Dodo Payments gives you the link as soon as the payment goes through.</p></li><li><h3>Make it yours</h3><p>{{ page.delivery }}</p></li></ol>
+<p class="note">Read the <a href="/policies/#refunds">refund policy</a> and <a href="/policies/#terms">terms</a> before you buy.</p></section>

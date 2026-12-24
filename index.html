@@ -1,0 +1,10 @@
+---
+layout: default
+summary: Website templates designed by Pratheepan S. Pay once, get the link and edit the site yourself.
+---
+<div class="w top"><h1>Website templates, ready to edit</h1>
+<p>I design and build each one myself. Pay once, get the link and make the site yours.</p></div>
+<section class="w products" id="products" aria-label="Products">
+{% assign items = site.products | sort: "order" %}{% for p in items %}<a class="card" href="{{ p.url }}"><img class="shot" src="{{ p.image }}" alt="{{ p.image_alt | escape }}"><div class="info"><h2>{{ p.title }}</h2><p>{{ p.summary }}</p><div class="foot"><strong>${{ p.price }}</strong><span class="more">See details</span></div></div></a>
+{% endfor %}</section>
+<section class="ask" id="contact"><div class="w"><h2>Contact</h2><p>Ask me anything before or after you buy. You can also see <a href="{{ site.behance }}">my work on Behance</a>.</p><a class="mail" href="mailto:{{ site.email }}">{{ site.email }}</a></div></section>
