@@ -8,13 +8,17 @@
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
 <meta property="og:description" content="{{ page.summary | escape }}">
 {% if page.image %}<meta property="og:image" content="{{ site.url }}{{ page.image }}">{% endif %}
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%232450ff' d='M0 0h16v16H0z'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" sizes="32x32" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#050607">
 <link rel="preload" href="/hg.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="w"><a class="brand" href="/">{{ site.title }}</a><nav aria-label="Main"><a href="/#products">Products</a><a href="/policies/#refunds">Refunds</a><a href="/#contact">Contact</a></nav></div></header>
+<header><div class="w"><a class="brand" href="/"><svg viewBox="10 6 44 52" aria-hidden="true"><path fill="#f2f4f6" d="M10 6h12v52H10z"/><path fill="#2450ff" d="M26 40V22A16 16 0 0 1 42 6h12v18a16 16 0 0 1-16 16z"/></svg>{{ site.title }}</a><nav aria-label="Main"><a href="/#products">Products</a><a href="/policies/#refunds">Refunds</a><a href="/#contact">Contact</a></nav></div></header>
 <main id="main">
 {{ content }}
 </main>
