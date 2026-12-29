@@ -4,7 +4,7 @@ layout: default
 <div class="w hero">
 <div><h1>{{ page.title }}</h1>
 <p>{{ page.summary }}</p>
-<div class="btns"><a class="b" href="{{ page.buy }}">Buy for ${{ page.price }}</a>{% if page.demo %}<a class="b g" href="{{ page.demo }}">See the demo</a>{% endif %}</div></div>
+<div class="btns"><a class="b" href="{{ page.buy }}">Buy for ${{ page.price }}</a>{% if page.demo %}<a class="b g" href="{{ page.demo }}" target="_blank" rel="noopener" aria-label="See the demo (opens in a new tab)">See the demo</a>{% endif %}</div></div>
 <img class="shot" src="{{ page.image }}" alt="{{ page.image_alt | escape }}">
 </div>
 <section class="get{% unless page.detail_image %} solo{% endunless %}"><div class="w">
